@@ -1,0 +1,4 @@
+- NodeJS
+- Socket.io
+- MongoDB
+- Jest
