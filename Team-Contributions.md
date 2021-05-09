@@ -15,7 +15,7 @@
 - Deployed application backend to Heroku
 
 ## Wong
-- assisted backend endpoint planning
+- Assisted backend endpoint planning
 - Planned flow for frontend using Figma
 - Designed almost all of the frontend component
 - Implemented integration for all API endpoints, with slight help for socket integration
