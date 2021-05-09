@@ -1,4 +1,7 @@
-# UI Design
+# User interface Design
+
+Flatmates was designed beginning with a basic set of screen diagrams for the main screens.
+Below is shown the screen diagram compared to the final look of the user interface 
 
 ## Figma design
 ![image](https://user-images.githubusercontent.com/45830988/117570113-14703d00-b11d-11eb-9952-3957504229f9.png)
