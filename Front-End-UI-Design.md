@@ -21,7 +21,7 @@
 ![image](https://user-images.githubusercontent.com/45830988/117569603-8f842400-b11a-11eb-93a2-0e14c4e0d4aa.png)
 
 ### Room - show all room members
-![image](https://user-images.githubusercontent.com/45830988/117570466-4fbf3b80-b11e-11eb-9d4b-bb334ec622a4.png)
+![image](https://user-images.githubusercontent.com/45830988/117570602-e1c74400-b11e-11eb-8dae-6e1d8a3aa9ee.png)
 
 ### Message board
 ![image](https://user-images.githubusercontent.com/45830988/117570503-73828180-b11e-11eb-9abc-e8c84d6173bc.png)
