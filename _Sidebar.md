@@ -4,6 +4,7 @@
 * [Team Contributions](https://github.com/Team-5-Cyan-Camel/Flatmates/wiki/Team-Contributions)
 * [Meeting Minutes](https://github.com/Team-5-Cyan-Camel/Flatmates/wiki/Meeting-Minutes)
 ### **Frontend Documentation**
+* [Front End UI design](https://github.com/Team-5-Cyan-Camel/Flatmates/wiki/Front-End-UI-Design)
 * [Front End Features](https://github.com/Team-5-Cyan-Camel/Flatmates/wiki/Front-End-Features)
 ### **Backend Documentation**
 * [Backend Technologies](https://github.com/Team-5-Cyan-Camel/Flatmates/wiki/Backend-Technologies)
