@@ -15,20 +15,18 @@
 
 ## Screenshots
 ### Login Screen
-### Lobby
+![image](https://user-images.githubusercontent.com/45830988/117569029-a5441a00-b117-11eb-9da7-c8ac6e6af3bf.png)
+![image](https://user-images.githubusercontent.com/45830988/117569036-ab39fb00-b117-11eb-97cc-8aee5de004be.png)
+### Join Room
+![image](https://user-images.githubusercontent.com/45830988/117569603-8f842400-b11a-11eb-93a2-0e14c4e0d4aa.png)
 
-### Help Screen
-![Game screen](https://i.imgur.com/1twrz8X.png)
-### Game Screen (Just Entered)
-![Role Reveal](https://i.imgur.com/Tfnkk6N.png)
-![Initial screen](https://i.imgur.com/8mQfbh4.png)
-### Game Screen (Selecting someone for trial)
-![Trial](https://i.imgur.com/n53hyHr.png)
-### Game Screen (Vote to kill or abstain)
-![Kill or abstain](https://i.imgur.com/yoobjvx.png)
-### Game Screen (Kill vote reveal)
-![kill vote reveal](https://i.imgur.com/Gm8bsmr.png)
-### Game Screen (Role Reveal)
-![Role reveal](https://i.imgur.com/A7L5y4i.png)
-### Game Screen (you are dead)
+### Room - show all room members
+![image](https://user-images.githubusercontent.com/45830988/117570466-4fbf3b80-b11e-11eb-9d4b-bb334ec622a4.png)
+
+### Message board
+![image](https://user-images.githubusercontent.com/45830988/117570503-73828180-b11e-11eb-9abc-e8c84d6173bc.png)
+
+### Roster
+![image](https://user-images.githubusercontent.com/45830988/117570536-9d3ba880-b11e-11eb-8016-84419af66e1e.png)
+
 
