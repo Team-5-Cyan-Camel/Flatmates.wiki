@@ -12,14 +12,14 @@ Front End Features
 2. Fill in all text fields. Ensure the password is the same for both fields
 3. On a successful account creation, you will be directed to joining a room.
 
-## Login
-![image](https://user-images.githubusercontent.com/54381704/117561517-8d56a100-b0eb-11eb-8411-1e3429b88da5.png)
+## Sign In
+![image](https://user-images.githubusercontent.com/54381704/117570947-9e6dd500-b120-11eb-933d-9409577a5f9b.png)
 1. Provide credentials to the text fields
 2. On a incorrect login, you will be alerted of such
 3. On a successful login, you were be directed to your room if you are in a room already. Otherwise, you are moved to join a room.
 
 ## Joining a Room
-![image](https://user-images.githubusercontent.com/54381704/117561565-0655f880-b0ec-11eb-8f55-55c5d371f3d3.png)
+![image](https://user-images.githubusercontent.com/54381704/117571001-c9582900-b120-11eb-82f2-40572da1ecd8.png)
 1. If you decide to make a new room, click on `Generate`
 2. Otherwise, provide the Room Code you wish to join. If the room code is valid, you will be redirected to the correct room
 
