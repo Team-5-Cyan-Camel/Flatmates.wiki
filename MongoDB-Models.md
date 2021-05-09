@@ -1,24 +1,24 @@
 ## User: Document
-username: String
-password: String
-isHost: Boolean
-roomCode: Room._id
-email: String,
-name: String
-phoneNumber: String,
-sessionID: String,
+- `username`: _String_
+- `password`: _String_
+- `isHost`: _Boolean_
+- `roomCode`: _Room._id_
+- `email`: _String_,
+- `name`: _String_
+- `phoneNumber`: _String_,
+- `sessionID`: _String_,
 
 ## Room: Document
-host: User._id
-rosters: [Roster]
-users: [User._id]
+- `host`: _User._id_
+- `rosters`: [_Roster_]
+- `users`: [_User._id_]
 
 ## Roster: Subdocument
-title: String
-tasks: [Task]
-assignedUsers: [User._id]
+- `title`: _String_
+- `tasks`: [_Task_]
+- `assignedUsers`: [_User._id_]
 
 ## Task: Subdocument
-title: String
-description: String
-userIndex: Number
+- `title`: _String_
+- `description`: _String_
+- `userIndex`: _Number_
