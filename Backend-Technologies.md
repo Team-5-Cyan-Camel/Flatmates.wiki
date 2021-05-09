@@ -1,4 +1,4 @@
-- NodeJS
-- Socket.io
-- MongoDB
-- Jest
+- [NodeJS](https://nodejs.org/en/)
+- [Socket.io](https://socket.io)
+- [MongoDB](https://www.mongodb.com)
+- [Jest](https://jestjs.io)
