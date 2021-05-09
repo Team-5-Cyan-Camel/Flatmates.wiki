@@ -2,6 +2,7 @@
 ### **General Documentation**
 * [Team](https://github.com/Team-5-Cyan-Camel/Flatmates/wiki/Team)
 * [Team Contributions](https://github.com/Team-5-Cyan-Camel/Flatmates/wiki/Team-Contributions)
+* [Meeting Minutes](https://github.com/Team-5-Cyan-Camel/Flatmates/wiki/Meeting-Minutes)
 ### **Frontend Documentation**
 * [Front End Features](https://github.com/Team-5-Cyan-Camel/Flatmates/wiki/Front-End-Features)
 ### **Backend Documentation**
