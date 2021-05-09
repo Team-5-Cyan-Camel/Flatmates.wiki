@@ -66,7 +66,8 @@ Front End Features
 3. When finished edits, by pressing `update`, your details will be updated
 
 ## Chat Board
-<Image to be added>
+![image](https://user-images.githubusercontent.com/54381704/117562306-17096d00-b0f2-11eb-8936-dce83dd70456.png)
+1. As a user, you will be able to chat with other members who are active at the same time
 
 ## Leave Room
 ![image](https://user-images.githubusercontent.com/54381704/117561704-49649b80-b0ed-11eb-8c38-f591fbed2280.png)
