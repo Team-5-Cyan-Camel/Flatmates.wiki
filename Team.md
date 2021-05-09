@@ -8,5 +8,5 @@ Contributions of each Team Member can be found in our [Contributions Page.](http
 |-----------------|---------------------------|--------------------|
 | Leon Chin       | lchi184@aucklanduni.ac.nz | UltimaKuma         |
 | Daniel Hor      | dhor051@aucklanduni.ac.nz | Dhors              |
-| Wong Chong    | a | a            |
-| Jack Chamberlain     | a | a             |
+| Wong Chong    | wcho400@aucklanduni.ac.nz | OverCry           |
+| Jack Chamberlain   | jcha928@aucklanduni.ac.nz | JChamberlain28             |
